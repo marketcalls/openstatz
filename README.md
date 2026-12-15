@@ -253,6 +253,12 @@ cd app && npm ci && npm run build
 cp -r dist/* ../openstatz/app/static/
 ```
 
+## Openflare Technologies Ecosystem
+
+This project is part of the **Openflare Technologies Ecosystem**, created by **Rajandran R** and developed and maintained by **Openflare Technologies**.
+
+Website: [openflare.in](https://openflare.in)
+
 ## License
 
 Apache 2.0. See [LICENSE.txt](./LICENSE.txt) and [NOTICE](./NOTICE).
